@@ -1,0 +1,48 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ Admin";
+    Layout = "~/Areas/Admin/Views/Shared/_TTHLayoutAdmin.cshtml";
+}
+
+<h1 class="mb-4">Trang Quản Trị</h1>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Sản phẩm</h5>
+                <p class="card-text">Quản lý danh mục, thêm/xóa/sửa sản phẩm.</p>
+                <a asp-area="Admin" asp-controller="SanPhams" asp-action="Index" class="btn btn-primary">Quản lý</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Hóa đơn</h5>
+                <p class="card-text">Theo dõi đơn hàng và thanh toán.</p>
+                <a asp-area="Admin" asp-controller="HoaDons" asp-action="Index" class="btn btn-primary">Xem</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Người dùng</h5>
+                <p class="card-text">Quản lý tài khoản khách hàng.</p>
+                <a asp-area="Admin" asp-controller="KhachHangs" asp-action="Index" class="btn btn-primary">Quản lý</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Thống kê</h5>
+                <p class="card-text">Xem báo cáo doanh thu.</p>
+                <a asp-area="Admin" asp-controller="Reports" asp-action="Index" class="btn btn-primary">Xem</a>
+            </div>
+        </div>
+    </div>
+</div>

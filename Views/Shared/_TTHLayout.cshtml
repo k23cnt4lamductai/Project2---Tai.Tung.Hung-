@@ -1,0 +1,55 @@
+﻿﻿@*
+  Custom layout styled to resemble
+*@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@(ViewData["Title"] ?? "TTHShop")</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="bg-white text-body">
+    <div class="w-100 py-1 bg-dark text-white small">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                TTHShop - Hotline:
+                <a href="tel:02438222228" class="link-light text-decoration-none">02438222228</a>
+            </div>
+            <div class="d-none d-md-block">info@TTH.vn</div>
+        </div>
+    </div>
+
+    <header class="border-bottom">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-uppercase" asp-controller="Home" asp-action="TTHIndex">
+                    TTHShop
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="TTHIndex">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="TTHAbout">Giới thiệu</a></li>
+						<li class="nav-item"><i class="bi bi-basket-fill"></i></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        @RenderBody()
+    </main>
+
+    <footer class="border-top py-3 text-center small text-muted">
+        &copy; 2025 - TTHShop
+    </footer>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

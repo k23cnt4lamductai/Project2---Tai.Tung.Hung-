@@ -1,0 +1,48 @@
+﻿@* Areas/Admin/Views/Shared/_TTHLayoutAdmin.cshtml *@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Admin</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/admin.css" /> @* style riêng cho Admin *@
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand fw-bold text-uppercase" href="/Admin">
+            TTH Admin - Bánh Ngọt
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAdmin">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarAdmin">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="/Admin/SanPhams">Sản phẩm</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Admin/KhachHangs">Khách hàng</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Admin/HoaDons">Hóa Đơn </a></li>
+            </ul>
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="/">Về trang bán hàng</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Account/Logout">Đăng xuất</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Content -->
+    <div class="container-fluid mt-3">
+        @RenderBody()
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-2 mt-4">
+        © 2025 TTH Quản Trị Bánh Ngọt
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
