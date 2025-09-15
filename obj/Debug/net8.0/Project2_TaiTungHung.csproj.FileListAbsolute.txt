@@ -121,7 +121,6 @@ C:\Project 2\Project2---Tai.Tung.Hung-\Project2_TaiTungHung\obj\Debug\net8.0\Pro
 C:\Project 2\Project2---Tai.Tung.Hung-\Project2_TaiTungHung\obj\Debug\net8.0\Project2_TaiTungHung.MvcApplicationPartsAssemblyInfo.cache
 C:\Project 2\Project2---Tai.Tung.Hung-\Project2_TaiTungHung\obj\Debug\net8.0\Project2_TaiTungHung.RazorAssemblyInfo.cache
 C:\Project 2\Project2---Tai.Tung.Hung-\Project2_TaiTungHung\obj\Debug\net8.0\Project2_TaiTungHung.RazorAssemblyInfo.cs
-C:\Project 2\Project2---Tai.Tung.Hung-\Project2_TaiTungHung\obj\Debug\net8.0\Project2_TaiTungHung.sourcelink.json
 C:\Project 2\Project2---Tai.Tung.Hung-\Project2_TaiTungHung\obj\Debug\net8.0\scopedcss\Views\Shared\_TTHLayout.cshtml.rz.scp.css
 C:\Project 2\Project2---Tai.Tung.Hung-\Project2_TaiTungHung\obj\Debug\net8.0\scopedcss\bundle\Project2_TaiTungHung.styles.css
 C:\Project 2\Project2---Tai.Tung.Hung-\Project2_TaiTungHung\obj\Debug\net8.0\scopedcss\projectbundle\Project2_TaiTungHung.bundle.scp.css
